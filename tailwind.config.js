@@ -1,0 +1,1 @@
+module.exports={content:["./app/**/*.{js,jsx}"],theme:{extend:{colors:{nuit:"#142B5F",ciel:"#3478F6",soleil:"#FF9F43",menthe:"#20B486",brume:"#F5F7FB"},fontFamily:{titre:["var(--f-titre)"],corps:["var(--f-corps)"]}}}};

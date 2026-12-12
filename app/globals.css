@@ -1,0 +1,4 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{font-family:var(--f-corps);background:#F5F7FB;color:#142B5F}
+:focus-visible{outline:3px solid #FF9F43;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
